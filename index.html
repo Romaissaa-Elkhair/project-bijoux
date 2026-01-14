@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bijoux - Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">Bijoux</a>
+      <nav class="nav">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#contact">Contact</a>
+        <button id="cartBtn" class="btn btn-outline">Panier (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Bijoux artisanaux</h1>
+          <p>Élégance, simplicité et qualité — découvrez notre collection.</p>
+          <a href="#catalogue" class="btn">Voir la collection</a>
+        </div>
+        <img src="https://picsum.photos/seed/jewelry/800/600" alt="Bijoux" class="hero-img">
+      </div>
+    </section>
+
+    <section id="catalogue" class="container catalogue">
+      <h2>Nos produits</h2>
+      <div class="grid" id="productGrid">
+        <!-- Exemple de produits -->
+        <article class="card" data-id="1" data-title="Collier Perle" data-price="59">
+          <img src="https://picsum.photos/seed/1/400/300" alt="Collier Perle">
+          <div class="card-body">
+            <h3>Collier Perle</h3>
+            <p class="price">€59</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="2" data-title="Boucles d'oreilles" data-price="45">
+          <img src="https://picsum.photos/seed/2/400/300" alt="Boucles d'oreilles">
+          <div class="card-body">
+            <h3>Boucles d'oreilles</h3>
+            <p class="price">€45</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="3" data-title="Bague Dorée" data-price="79">
+          <img src="https://picsum.photos/seed/3/400/300" alt="Bague Dorée">
+          <div class="card-body">
+            <h3>Bague Dorée</h3>
+            <p class="price">€79</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="4" data-title="Bracelet Fin" data-price="39">
+          <img src="https://picsum.photos/seed/4/400/300" alt="Bracelet Fin">
+          <div class="card-body">
+            <h3>Bracelet Fin</h3>
+            <p class="price">€39</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="5" data-title="Pendentif" data-price="49">
+          <img src="https://picsum.photos/seed/5/400/300" alt="Pendentif">
+          <div class="card-body">
+            <h3>Pendentif</h3>
+            <p class="price">€49</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="6" data-title="Chaine Minimal" data-price="69">
+          <img src="https://picsum.photos/seed/6/400/300" alt="Chaine Minimal">
+          <div class="card-body">
+            <h3>Chaine Minimal</h3>
+            <p class="price">€69</p>
+            <button class="btn btn-primary add-to-cart">Ajouter</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Pour commandes et questions : <a href="mailto:contact@bijoux.example">contact@bijoux.example</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Bijoux — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true">
+    <div class="cart-content">
+      <button id="closeCart" class="close">×</button>
+      <h3>Votre panier</h3>
+      <ul id="cartList" class="cart-list"></ul>
+      <div class="cart-footer">
+        <p>Total : <strong id="cartTotal">€0</strong></p>
+        <button id="checkoutBtn" class="btn btn-primary">Commander</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

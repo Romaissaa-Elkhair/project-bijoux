@@ -1,0 +1,58 @@
+/* Variables de couleurs */
+:root{
+  --rose: #B76E79;
+  --ivory: #FFF8F0;
+  --dark: #333333;
+  --muted: #707070;
+  --max-width: 1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  color:var(--dark);background:var(--ivory);
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:1rem}
+.logo{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--rose);text-decoration:none}
+.nav a{margin-right:1rem;color:var(--dark);text-decoration:none}
+.btn{padding:.6rem .9rem;border-radius:6px;border:0;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid var(--muted)}
+.btn-primary{background:var(--rose);color:#fff}
+
+.hero{padding:2.5rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero h1{font-family:'Playfair Display',serif;font-size:2.4rem;margin:0}
+.hero p{color:var(--muted)}
+.hero-img{width:420px;max-width:40%;border-radius:8px;object-fit:cover}
+
+.catalogue h2{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 3px 8px rgba(0,0,0,0.06)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:1rem}
+.card-body h3{margin:.2rem 0}
+.price{color:var(--rose);font-weight:600}
+
+.site-footer{padding:2rem 0;text-align:center;color:var(--muted)}
+
+/* Cart modal */
+.cart-modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;padding:1rem}
+.cart-modal[aria-hidden="false"]{display:flex}
+.cart-content{background:#fff;padding:1.2rem;border-radius:8px;max-width:420px;width:100%;position:relative}
+.close{position:absolute;right:.6rem;top:.4rem;background:transparent;border:0;font-size:1.4rem}
+.cart-list{list-style:none;padding:0;margin:0 0 1rem 0;max-height:240px;overflow:auto}
+.cart-list li{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid #f0f0f0}
+
+/* Responsive */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{flex-direction:column}
+  .hero-img{max-width:100%}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}
